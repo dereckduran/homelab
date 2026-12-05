@@ -6,3 +6,4 @@ resources:
   - cloudflare-api-token-secret.yaml
   - cloudflare
   - tailscale
+  - cnpg
