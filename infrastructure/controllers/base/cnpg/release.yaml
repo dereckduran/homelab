@@ -12,7 +12,7 @@ spec:
       sourceRef:
         kind: HelmRepository
         name: cnpg
-        namespace: flux-system
+        namespace: cnpg-system
   install:
     crds: CreateReplace
   upgrade:
