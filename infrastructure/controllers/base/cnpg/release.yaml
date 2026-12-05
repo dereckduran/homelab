@@ -13,6 +13,9 @@ spec:
         kind: HelmRepository
         name: cnpg
         namespace: cnpg-system
+      values:
+        monitoring:
+          podMonitorEnabled: true
   install:
     crds: CreateReplace
   upgrade:
