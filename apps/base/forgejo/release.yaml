@@ -55,6 +55,8 @@ spec:
           ADAPTER: memory
         queue:
           TYPE: level
+        service:
+          DISABLE_REGISTRATION: true
       additionalConfigFromEnvs:
         - name: FORGEJO__DATABASE__PASSWD
           valueFrom:
