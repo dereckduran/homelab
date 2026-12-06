@@ -44,6 +44,7 @@ spec:
         server:
           DOMAIN: skynet-source.aegean-iguana.ts.net
           ROOT_URL: https://skynet-source.aegean-iguana.ts.net/
+          SSH_DOMAIN: skynet-source-ssh.aegean-iguana.ts.net
         database:
           DB_TYPE: postgres
           HOST: forgejo-db-rw:5432
