@@ -39,8 +39,11 @@ spec:
           additionalLabels:
             release: kube-prometheus-stack
       config:
-        APP_NAME: "Dereck's Forgejo"
-        APP_SLOGAN: "Dereck's homelab git repo"
+        APP_NAME: "Skynet Source"
+        APP_SLOGAN: "Source Code For Dereck's Homelab"
+        server:
+          DOMAIN: skynet-source.aegean-iguana.ts.net
+          ROOT_URL: https://skynet-source.aegean-iguana.ts.net/
         database:
           DB_TYPE: postgres
           HOST: forgejo-db-rw:5432
