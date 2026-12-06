@@ -6,4 +6,4 @@ spec:
   interval: 24h
   url: oci://code.forgejo.org/forgejo-helm/forgejo
   ref:
-    tag: "17.3.x"
+    semver: "17.3.x"
