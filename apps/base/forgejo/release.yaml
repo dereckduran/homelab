@@ -1,0 +1,56 @@
+apiVersion: helm.toolkit.fluxcd.io/v2
+kind: HelmRelease
+metadata:
+  name: forgejo
+spec:
+  chartRef:
+    kind: OCIRepository
+    name: forgejo
+  interval: 10m
+  values:
+    postgresql:
+      enabled: false
+    postgresql-ha:
+      enabled: false
+    valkey-cluster:
+      enabled: false
+    valkey:
+      enabled: false
+    containerSecurityContext:
+      allowPrivilegeEscalation: false
+      runAsGroup: 1000
+      runAsNonRoot: true
+      runAsUser: 1000
+    persistence:
+      enabled: true
+      storageClass: local-path
+      accessModes:
+        - ReadWriteOnce
+      size: 20Gi
+    gitea:
+      metrics:
+        enabled: true
+        serviceMonitor:
+          enabled: true
+          additionalLabels:
+            release: kube-prometheus-stack
+      config:
+        APP_NAME: "Dereck's Forgejo"
+        APP_SLOGAN: "Dereck's homelab git repo"
+        database:
+          DB_TYPE: postgres
+          HOST: forgejo-db-rw:5432
+          USER: forgejo
+          NAME: forgejo
+        session:
+          PROVIDER: db
+        cache:
+          ADAPTER: memory
+        queue:
+          TYPE: level
+      additionalConfigFromEnvs:
+        - name: FORGEJO__DATABASE__PASSWD
+          valueFrom:
+            secretKeyRef:
+              name: forgejo-db-app
+              key: password

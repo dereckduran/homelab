@@ -4,3 +4,5 @@ namespace: forgejo
 resources:
   - namespace.yaml
   - database.yaml
+  - repository.yaml
+  - release.yaml
