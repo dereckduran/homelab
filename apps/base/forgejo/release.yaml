@@ -28,6 +28,10 @@ spec:
         - ReadWriteOnce
       size: 20Gi
     gitea:
+      admin:
+        existingSecret: forgejo-admin
+        email: dereckduranm@gmail.com
+        passwordMode: keepUpdated
       metrics:
         enabled: true
         serviceMonitor:

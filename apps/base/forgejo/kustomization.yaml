@@ -6,3 +6,4 @@ resources:
   - database.yaml
   - repository.yaml
   - release.yaml
+  - admin-secret.yaml
