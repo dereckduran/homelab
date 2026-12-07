@@ -113,6 +113,7 @@ kubectl exec deploy/<name> -n <ns> -- grep <setting> <config file>
 curl, log in, push a commit, whatever the app is for
 
 ## Useful controls
+k kustomize <directory> > /dev/null && echo "ok"
 flux reconcile helmrelease <n> -n <ns> --force   re-run an upgrade with no git change
 k rollout restart deploy/<x> -n <ns>             safe way to restart pods
 flux suspend / resume helmrelease <n> -n <ns>    pause Flux while testing a manual fix

@@ -42,4 +42,15 @@ spec:
           - secretName: ingress-cert
             hosts:
               - grafana.dereckduran.dev
-
+    prometheus:
+      prometheusSpec:
+        retention: 30d
+        retentionSize: "40GiB"
+        storageSpec:
+          volumeClaimTemplate:
+            spec:
+              storageClassName: local-path
+              accessModes: ["ReadWriteOnce"]
+              resources:
+                requests:
+                  storage: 50Gi
