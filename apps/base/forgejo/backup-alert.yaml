@@ -1,0 +1,17 @@
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: forgejo-db-backups
+  labels:
+    release: kube-prometheus-stack
+spec:
+  groups:
+    - name: cnpg-backups
+      rules:
+        - alert: CNPGBackupStale
+          expr: time() - barman_cloud_cloudnative_pg_io_last_available_backup_timestamp > 26 * 3600
+          for: 15m
+          labels:
+            severity: critical
+          annotations:
+            summary: "No recent backup for {{ $labels.namespace }}/{{ $labels.pod }}"
