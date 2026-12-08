@@ -4,3 +4,4 @@ namespace: monitoring
 resources:
   - ../../base/kube-prometheus-stack/
   - grafana-admin.yaml
+  - grafana-app.yaml

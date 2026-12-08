@@ -42,6 +42,16 @@ spec:
           - secretName: ingress-cert
             hosts:
               - grafana.dereckduran.dev
+      smtp:
+        existingSecret: grafana-app
+        userKey: user
+        passwordKey: password
+      grafana.ini:
+        smtp:
+          enabled: true
+          host: smtp.gmail.com:587
+          from_address: dereckduranm@gmail.com
+          from_name: Grafana
     prometheus:
       prometheusSpec:
         retention: 30d
