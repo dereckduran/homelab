@@ -79,7 +79,7 @@ spec:
         ingressClassName: tailscale
         annotations:
           tailscale.com/proxy-group: ingress-proxies
-        hosts: [skynet-alerts]
+        hosts: [skynet-alerts.aegean-iguana.ts.net]
         paths: ["/"]
         pathType: Prefix
         tls:
