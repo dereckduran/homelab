@@ -9,3 +9,4 @@ resources:
   - admin-secret.yaml
   - service.yaml
   - monitor.yaml
+  - backup-alert.yaml
