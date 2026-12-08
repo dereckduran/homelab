@@ -25,6 +25,15 @@ spec:
         target:
           kind: PrometheusRule
   values:
+    # k3s has the scheduler, controller, proxy in one pod instead of many. This disables false alarms
+    kubeControllerManager:
+      enabled: false
+    kubeScheduler:
+      enabled: false
+    kubeProxy:
+      enabled: false
+    kubeEtcd:
+      enabled: false
     grafana:
       admin:
         existingSecret: grafana-admin
