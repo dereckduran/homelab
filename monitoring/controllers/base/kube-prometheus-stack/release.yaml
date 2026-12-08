@@ -34,6 +34,11 @@ spec:
       enabled: false
     kubeEtcd:
       enabled: false
+    prometheus-node-exporter:
+      containerSecurityContext:
+        # Fedora Server specific for disk usage alerts
+        seLinuxOptions:
+          type: spc_t
     grafana:
       admin:
         existingSecret: grafana-admin
