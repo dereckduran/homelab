@@ -79,13 +79,13 @@ spec:
         ingressClassName: tailscale
         annotations:
           tailscale.com/proxy-group: ingress-proxies
-        hosts: [alertmanager]
+        hosts: [skynet-alerts]
         paths: ["/"]
         pathType: Prefix
         tls:
-          - hosts: [alertmanager]
+          - hosts: [skynet-alerts]
       alertmanagerSpec:
-        externalUrl: https://alertmanager.aegean-iguana.ts.net
+        externalUrl: https://skynet-alerts.aegean-iguana.ts.net
         secrets:
           - grafana-app   # mounts the secret as files
       config:
