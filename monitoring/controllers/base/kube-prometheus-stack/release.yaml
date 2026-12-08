@@ -74,7 +74,18 @@ spec:
                 requests:
                   storage: 50Gi
     alertmanager:
+      ingress:
+        enabled: true
+        ingressClassName: tailscale
+        annotations:
+          tailscale.com/proxy-group: ingress-proxies
+        hosts: [alertmanager]
+        paths: ["/"]
+        pathType: Prefix
+        tls:
+          - hosts: [alertmanager]
       alertmanagerSpec:
+        externalUrl: https://alertmanager.aegean-iguana.ts.net
         secrets:
           - grafana-app   # mounts the secret as files
       config:
