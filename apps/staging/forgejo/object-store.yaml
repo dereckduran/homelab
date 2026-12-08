@@ -1,0 +1,17 @@
+apiVersion: barmancloud.cnpg.io/v1
+kind: ObjectStore
+metadata:
+  name: cnpg-backups
+spec:
+  configuration:
+    destinationPath: s3://cnpg-backups
+    endpointURL: http://skynet-nas.internal:30304
+    s3Credentials:
+      accessKeyId:
+        name: aws-creds
+        key: AWS_ACCESS_KEY_ID
+      secretAccessKey:
+        name: aws-creds
+        key: AWS_ACCESS_SECRET_KEY
+    wal:
+      compression: gzip

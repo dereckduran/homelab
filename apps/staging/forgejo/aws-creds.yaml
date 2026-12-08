@@ -1,0 +1,22 @@
+apiVersion: v1
+data:
+    AWS_ACCESS_KEY_ID: ENC[AES256_GCM,data:hsTAIS7Hf6iOMI4YoDBU8KiVFbOXb/NIk3y1jQ==,iv:2IaxuU0szL6eJyRDgRSsFqxQmlrun1ozpHXgJgIDjn8=,tag:Tw7pJOANUKuGKAyvg4sCjQ==,type:str]
+    AWS_SECRET_ACCESS_KEY: ENC[AES256_GCM,data:BrfuNlh3gpq8mNYtWiFIaYHGzjIUYWVy4tXTCO9o26H6VAeHXGUlfxGhKnavQtXVc0sN9Se2W2c=,iv:GiaBiLhO2RU0CcAcAeyOL2QG++uQKeOJp78zlPqHcno=,tag:ncsLcTeD+8tEHsD+m5PiiQ==,type:str]
+kind: Secret
+metadata:
+    name: aws-creds
+sops:
+    age:
+        - enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBMZmNQNEk0bmlnaDRXaGll
+            cThPeUZZZSt3bk9PMXJRem1VNlcxMHRMN2hJCkZDZTMwM0pEMnVIT0x6Wkl0RHE3
+            YmF2aktUMEkyNlIxOGd2TlNnWGsvb2MKLS0tIHRrcjUycWU1dEY4NTFJc05YMWhi
+            WHpxdGpwN0JCNk4vQmtzeWtTa2ZFbmcKBJn4S/gjz14aaOGK5jSsHpRGhBQ6pMki
+            LxcIZl555xG1cBY0dA8BjVKhSl+b8Izcd6Ctd0fWbJ6MPMhHwzhHew==
+            -----END AGE ENCRYPTED FILE-----
+          recipient: age1aljzk45u3887w3zu7s6cnn5tghg3khckllg26axzfmd4h0gxzv6qs0n3mh
+    encrypted_regex: ^(data)$
+    lastmodified: "2026-12-08T14:29:42Z"
+    mac: ENC[AES256_GCM,data:6cTx1CmSyFyTWoGj2QMTwZaS8MWWGjZ9d6kPZE6YSLPbsfRal6hYuIE3FM/epM+NUCzgHWK+v5nYyyGwnBECyTtoKdzc+4gdeFTKTCu+RIFbR1WOgvvbaI1cCRTFQVojqSBgIgOrtor+hI27zpanheSusSUnvZmQTqhxK1+6KNY=,iv:546b0v6hdFHnZVU2R2Z6/mlsHoGidO0HBPDoZTn2o3Y=,tag:xbv34ins1bEfbeeQhpv4Uw==,type:str]
+    version: 3.13.3

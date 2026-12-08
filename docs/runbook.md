@@ -118,6 +118,7 @@ flux reconcile helmrelease <n> -n <ns> --force   re-run an upgrade with no git c
 k rollout restart deploy/<x> -n <ns>             safe way to restart pods
 flux suspend / resume helmrelease <n> -n <ns>    pause Flux while testing a manual fix
 helm get values <r> -n <ns> -a                   everything in effect, including chart defaults
+helm search repo cnpg/plugin-barman-cloud --versions
 
 ## Safe vs careful
 Safe:      get, describe, logs, explain, diff, dry-run, rollout restart, reconcile
