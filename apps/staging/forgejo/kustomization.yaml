@@ -6,4 +6,4 @@ resources:
   - ingress.yaml
   - aws-creds.yaml
   - object-store.yaml
-  - forgejo-db-backups.yaml
+  - forgejo-db-backup.yaml

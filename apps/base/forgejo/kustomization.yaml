@@ -8,3 +8,4 @@ resources:
   - release.yaml
   - admin-secret.yaml
   - service.yaml
+  - monitor.yaml
