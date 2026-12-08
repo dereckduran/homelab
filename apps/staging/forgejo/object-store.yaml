@@ -15,3 +15,6 @@ spec:
         key: AWS_ACCESS_SECRET_KEY
     wal:
       compression: gzip
+    data:
+      compression: gzip
+  retentionPolicy: "30d"

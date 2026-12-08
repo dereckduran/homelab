@@ -1,0 +1,19 @@
+apiVersion: postgresql.cnpg.io/v1
+kind: Cluster
+metadata:
+  name: forgejo-restore
+spec:
+  instances: 1
+  imagePullPolicy: IfNotPresent
+  bootstrap:
+    recovery:
+      source: cnpg-backups
+  externalClusters:
+  - name: cnpg-backups
+    plugin:
+      name: barman-cloud.cloudnative-pg.io
+      parameters:
+        barmanObjectName: cnpg-backups
+        serverName: forgejo-db
+  storage:
+    size: 1Gi
