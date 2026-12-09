@@ -3,4 +3,4 @@ kind: ConfigMap
 metadata:
   name: restic-configmap
 data:
-  RESTIC_REPOSITORY: "s3://skynet-nas:30304/forgejo-backups"
+  RESTIC_REPOSITORY: "s3:http://skynet-nas:30304/forgejo-backups"
