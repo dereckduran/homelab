@@ -10,3 +10,6 @@ resources:
   - service.yaml
   - monitor.yaml
   - backup-alert.yaml
+  - cronjob.yaml
+  - restic-creds.yaml
+  - restic-configmap.yaml
