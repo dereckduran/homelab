@@ -30,3 +30,7 @@ spec:
           - name: gitea-shared-storage
             persistentVolumeClaim:
               claimName: gitea-shared-storage
+          securityContext:
+            seLinuxOptions:
+              level: "s0:c100,c200"
+  timeZone: "Etc/UTC"

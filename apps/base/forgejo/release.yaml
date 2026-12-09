@@ -8,6 +8,10 @@ spec:
     name: forgejo
   interval: 10m
   values:
+    podSecurityContext:
+      fsGroup: 1000
+      seLinuxOptions:
+        level: "s0:c100,c200"
     postgresql:
       enabled: false
     postgresql-ha:
