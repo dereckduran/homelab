@@ -22,3 +22,19 @@ spec:
             severity: critical
           annotations:
             summary: "WAL files piling past 5 for {{ $labels.namespace }}/{{ $labels.pod }}"
+
+        - alert: ForgejoDataBackupStale
+          expr: time() - kube_cronjob_status_last_successful_time{namespace="forgejo", cronjob="forgejo-data-backup-job"} > 26 * 3600
+          for: 15m
+          labels:
+            severity: critical
+          annotations:
+            summary: "Forgejo data backup hasn't succeeded in over 26 hours"
+
+        - alert: ForgejoDataBackupJobFailed
+          expr: kube_job_status_failed{namespace="forgejo", job_name=~"forgejo-data-backup-job.*"} > 0
+          for: 5m
+          labels:
+            severity: critical
+          annotations:
+            summary: "Forgejo data backup job {{ $labels.job_name }} failed"
