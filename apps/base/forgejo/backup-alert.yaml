@@ -15,3 +15,10 @@ spec:
             severity: critical
           annotations:
             summary: "No recent backup for {{ $labels.namespace }}/{{ $labels.pod }}"
+        - alert: CNPGWALBackLogPilingUp
+          expr: cnpg_collector_wal_archive_status{value = "ready"} > 5
+          for: 15m
+          labels:
+            severity: critical
+          annotations:
+            summary: "WAL files piling past 5 for {{ $labels.namespace }}/{{ $labels.pod }}"
