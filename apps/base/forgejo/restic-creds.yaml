@@ -1,0 +1,23 @@
+apiVersion: v1
+data:
+    AWS_ACCESS_KEY_ID: ENC[AES256_GCM,data:WMuWi2WEWEFHmM4InUfGpqsIWoausQXTNNfg7Q==,iv:VY2WlZL3e2bVcDHOGrsUao8pMYDScFFYXFjDr8ZsTbQ=,tag:bZ9zJhdtZlGOa+tLj8FJ7A==,type:str]
+    AWS_SECRET_ACCESS_KEY: ENC[AES256_GCM,data:AuRTrkYvcYBYkrGD/CTop5OLe3QRJGN65/+2obMwxEnFCZsbZgAG4NW+iNql2yZQt6WzsUd25co=,iv:GMkvqqM0rZ28U8RzE3sP6iTlkibMUYp/BvrG4NEEywQ=,tag:5kpQKVa/jxK1t5dqxlzGUw==,type:str]
+    RESTIC_PASSWORD: ENC[AES256_GCM,data:xWgDoqdBhR8I7s2mlrmFt1PpbbOo/PTIwA==,iv:hQ86czV81NzF/S9q5j/M/PCGxCZK3WIa80+7ksuEb+8=,tag:4XIcURMQjlPKm6RtHwnFRQ==,type:str]
+kind: Secret
+metadata:
+    name: restic-creds
+sops:
+    age:
+        - enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA3WkhXVzZpUkNSSDliV3ly
+            aWZWY0JTa21LMkhSTmcrejFWVmZNS0kvL2tjCllnZjZLMFZBL3FXK0dnTnovR3Fo
+            QytXYzdVT3M4ajk0cEtzSWhrREZlNm8KLS0tIHI4RmdqL0V1OFlqWlNhVFNrKzlP
+            SlNuVndEakJ0MklNMEtCMVhOcWkvMWMKAgzYqPBcdWjv6YoeAEJRkTQRdslpK0rg
+            J5V0fPvW2GfSGwH0P38pdN7RsEh+NPGnqUUcopiAk4vjcdyjxfEnaw==
+            -----END AGE ENCRYPTED FILE-----
+          recipient: age1aljzk45u3887w3zu7s6cnn5tghg3khckllg26axzfmd4h0gxzv6qs0n3mh
+    encrypted_regex: ^(data)$
+    lastmodified: "2026-12-09T06:51:17Z"
+    mac: ENC[AES256_GCM,data:VYogCbWay2haLw/IHEBPm4J/URfMNTsDiDHX2oCgEU71npaD5BQF4Y9o1JLCKxhfIWNXvgeYqdnChrLbjGLeBB2uQ729vpqq/PDXILvx7a06z6sKdpC+c8BcNvA2KXbMuQ6mpTQcxPBdI6XaHUl86d747w0X5ZtLVCn2rD5RTy8=,iv:boc7l+asz/pUDrOP3UcbITDewQpjdmTdPd86nvV8OmI=,tag:IofIixuPg3JX7X7hLnJ7og==,type:str]
+    version: 3.13.3
