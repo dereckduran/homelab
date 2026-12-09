@@ -16,7 +16,7 @@ spec:
           annotations:
             summary: "No recent backup for {{ $labels.namespace }}/{{ $labels.pod }}"
         - alert: CNPGWALBackLogPilingUp
-          expr: cnpg_collector_wal_archive_status{value = "ready"} > 5
+          expr: cnpg_collector_pg_wal_archive_status{value = "ready"} > 5
           for: 15m
           labels:
             severity: critical
