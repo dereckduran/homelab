@@ -14,9 +14,9 @@ spec:
               image: instrumentisto/restic:0.18
               envFrom:
                 - secretRef:
-                  name: restic-creds
+                    name: restic-creds
                 - configMapRef:
-                  name: restic-configmap
+                    name: restic-configmap
               command:
                 - /bin/sh
                 - -c
