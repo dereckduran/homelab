@@ -20,7 +20,7 @@ spec:
               command:
                 - /bin/sh
                 - -c
-                - restic backup /data && restic forget --keep-daily 14 --prune
+                - restic backup --host forgejo /data && restic forget --group-by paths --keep-daily 14 --prune
               volumeMounts:
                 - name: gitea-shared-storage
                   mountPath: /data
