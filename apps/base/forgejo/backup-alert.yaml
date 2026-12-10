@@ -32,7 +32,7 @@ spec:
             summary: "Forgejo data backup hasn't succeeded in over 26 hours"
 
         - alert: ForgejoDataBackupJobFailed
-          expr: kube_job_status_failed{namespace="forgejo", job_name=~"forgejo-data-backup-job.*"} > 0
+          expr: time() - kube_cronjob_status_last_successful_time{namespace="forgejo", cronjob="forgejo-data-backup-job"} > 26*3600
           for: 5m
           labels:
             severity: critical
