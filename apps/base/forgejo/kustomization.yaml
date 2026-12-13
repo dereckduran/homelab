@@ -13,3 +13,6 @@ resources:
   - cronjob.yaml
   - restic-creds.yaml
   - restic-configmap.yaml
+  - forgejo-runner.yaml
+  - forgejo-runner-secret.yaml
+  - forgejo-runner-config.yaml
