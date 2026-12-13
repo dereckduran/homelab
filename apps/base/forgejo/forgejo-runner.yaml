@@ -51,7 +51,7 @@ spec:
               mountPath: /data
       containers:
         - name: runner
-          image: code.forgejo.org/forgejo/runner:13.2.2
+          image: code.forgejo.org/forgejo/runner:13.3.0
           securityContext:
             runAsUser: 1000
             runAsGroup: 1000
