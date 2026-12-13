@@ -86,7 +86,7 @@ spec:
             - name: runner-config
               mountPath: /etc/runner
         - name: dind
-          image: docker:28-dind
+          image: docker:29-dind
           securityContext:
             privileged: true
           env:
