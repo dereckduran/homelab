@@ -20,7 +20,7 @@ spec:
         runAsUser: 1000 # node user
         runAsGroup: 1000 # node group
       containers:
-      - image: advplyr/audiobookshelf:2.38.0
+      - image: advplyr/audiobookshelf:2.39.0
         name: audiobookshelf
         envFrom:
           - configMapRef:
