@@ -7,4 +7,4 @@ data:
   RENOVATE_AUTODISCOVER: "false"
   RENOVATE_GIT_AUTHOR: "Dereck's Renovate Bot <bot@renovateapp.com>"
   RENOVATE_PLATFORM: "forgejo"
-  RENOVATE_ENDPOINT: "https://skynet-source.aegean-iguana.ts.net/api/v1"
+  RENOVATE_ENDPOINT: "https://skynet-source.aegean-iguana.ts.net/api/v1/"
