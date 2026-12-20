@@ -1,0 +1,25 @@
+name: pre-commit
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  pre-commit:
+    runs-on: docker
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install tools
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends python3-pip git curl ca-certificates
+          pip install --break-system-packages pre-commit
+          arch=$(dpkg --print-architecture)
+          curl -fsSL "https://dl.k8s.io/release/$(curl -fsSL https://dl.k8s.io/release/stable.txt)/bin/linux/${arch}/kubectl" -o /usr/local/bin/kubectl
+          chmod +x /usr/local/bin/kubectl
+          curl -fsSL "https://github.com/yannh/kubeconform/releases/latest/download/kubeconform-linux-${arch}.tar.gz" | tar -xz -C /usr/local/bin kubeconform
+
+      - name: Run pre-commit
+        run: pre-commit run --all-files --show-diff-on-failure
