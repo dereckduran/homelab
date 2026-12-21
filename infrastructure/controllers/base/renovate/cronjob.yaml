@@ -14,7 +14,7 @@ spec:
             - name: renovate
               image: renovate/renovate:45.44.5
               args:
-                - dereckduran/homelab
+                - dereck/homelab
               envFrom:
                 - secretRef:
                     name: renovate-container-env
